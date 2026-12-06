@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MixLab" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/deck_a</item>
+        <item name="colorOnPrimary">@color/bg</item>
+        <item name="colorSecondary">@color/deck_b</item>
+        <item name="colorOnSecondary">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="materialButtonStyle">@style/Widget.MixLab.Button</item>
+        <item name="chipStyle">@style/Widget.MixLab.Chip</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.MixLab.BottomSheet</item>
+    </style>
+
+    <!-- Text -->
+    <style name="TextAppearance.MixLab.Headline" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.MixLab.Title" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.MixLab.Body" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="TextAppearance.MixLab.Overline" parent="TextAppearance.MaterialComponents.Overline">
+        <item name="android:textColor">@color/deck_b</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <!-- Buttons: pill shaped, 56 dp tall (above the 48 dp touch-target minimum) -->
+    <style name="Widget.MixLab.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">28dp</item>
+    </style>
+    <style name="Widget.MixLab.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="strokeColor">@color/deck_b</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="iconTint">@color/deck_b</item>
+    </style>
+    <style name="Widget.MixLab.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/deck_b</item>
+        <item name="iconTint">@color/deck_b</item>
+    </style>
+
+    <!-- Mood chips -->
+    <style name="Widget.MixLab.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="android:textSize">16sp</item>
+        <item name="chipMinHeight">48dp</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- Bottom sheet (save dialog) -->
+    <style name="ThemeOverlay.MixLab.BottomSheet" parent="ThemeOverlay.MaterialComponents.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.MixLab.BottomSheet</item>
+    </style>
+    <style name="Widget.MixLab.BottomSheet" parent="Widget.MaterialComponents.BottomSheet.Modal">
+        <item name="backgroundTint">@color/surface</item>
+    </style>
+</resources>

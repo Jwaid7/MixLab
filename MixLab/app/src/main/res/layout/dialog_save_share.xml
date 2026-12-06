@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom sheet shown by "Save WAV": file name, dropdown (sample rate), radio buttons (location) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_sheet_handle" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/save_title"
+        android:textAppearance="@style/TextAppearance.MixLab.Headline" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilFileName"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="@string/file_name"
+        app:boxStrokeColor="@color/deck_b"
+        app:hintTextColor="@color/deck_b">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etFileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:maxLines="1"
+            android:textColor="@color/text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/sample_rate"
+        app:boxStrokeColor="@color/deck_b"
+        app:endIconTint="@color/deck_b"
+        app:hintTextColor="@color/deck_b">
+
+        <AutoCompleteTextView
+            android:id="@+id/dropSampleRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none"
+            android:textColor="@color/text" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/save_to"
+        android:textAppearance="@style/TextAppearance.MixLab.Title"
+        android:textSize="16sp" />
+
+    <RadioGroup
+        android:id="@+id/rgLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbMusic"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:buttonTint="@color/deck_b"
+            android:checked="true"
+            android:text="@string/loc_music"
+            android:textColor="@color/text" />
+
+        <RadioButton
+            android:id="@+id/rbDownloads"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:buttonTint="@color/deck_b"
+            android:text="@string/loc_downloads"
+            android:textColor="@color/text" />
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSheetCancel"
+            style="@style/Widget.MixLab.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:text="@string/cancel" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSheetSave"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:text="@string/save"
+            app:icon="@drawable/ic_download" />
+    </LinearLayout>
+</LinearLayout>

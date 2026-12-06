@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Panel 3 : Mixer console -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mixer_title"
+            android:textAppearance="@style/TextAppearance.MixLab.Headline" />
+
+        <!-- Banner: which AI recipe is applied -->
+        <TextView
+            android:id="@+id/txtBanner"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_banner"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/deck_b"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Jog wheels -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.csci410.mixlab.ui.JogWheelView
+                android:id="@+id/jogA"
+                android:layout_width="132dp"
+                android:layout_height="132dp"
+                android:layout_marginEnd="16dp"
+                android:contentDescription="Deck A jog wheel" />
+
+            <com.csci410.mixlab.ui.JogWheelView
+                android:id="@+id/jogB"
+                android:layout_width="132dp"
+                android:layout_height="132dp"
+                android:layout_marginStart="16dp"
+                android:contentDescription="Deck B jog wheel" />
+        </LinearLayout>
+
+        <!-- Crossfader -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:text="@string/crossfader"
+            android:textAppearance="@style/TextAppearance.MixLab.Overline" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A"
+                android:textColor="@color/deck_a"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.slider.Slider
+                android:id="@+id/crossfader"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:contentDescription="@string/crossfader"
+                android:value="0.5"
+                android:valueFrom="0.0"
+                android:valueTo="1.0"
+                app:labelBehavior="gone"
+                app:thumbColor="@color/text"
+                app:trackColorActive="@color/deck_b"
+                app:trackColorInactive="@color/deck_a" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="B"
+                android:textColor="@color/deck_b"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Parameter sliders (start at the AI values, user can adjust) -->
+        <com.csci410.mixlab.ui.ParamSliderView
+            android:id="@+id/sliderTempo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:paramLabel="@string/tempo"
+            app:paramMax="180"
+            app:paramMin="60"
+            app:paramStep="1"
+            app:paramUnit="@string/unit_bpm"
+            app:paramValue="84" />
+
+        <com.csci410.mixlab.ui.ParamSliderView
+            android:id="@+id/sliderBass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:paramLabel="@string/bass"
+            app:paramMax="12"
+            app:paramMin="-6"
+            app:paramSigned="true"
+            app:paramStep="0.5"
+            app:paramUnit="@string/unit_db"
+            app:paramValue="4" />
+
+        <com.csci410.mixlab.ui.ParamSliderView
+            android:id="@+id/sliderReverb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:paramLabel="@string/reverb"
+            app:paramMax="100"
+            app:paramMin="0"
+            app:paramStep="1"
+            app:paramUnit="@string/unit_percent"
+            app:paramValue="35" />
+
+        <com.csci410.mixlab.ui.ParamSliderView
+            android:id="@+id/sliderEcho"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:paramLabel="@string/echo"
+            app:paramMax="100"
+            app:paramMin="0"
+            app:paramStep="1"
+            app:paramUnit="@string/unit_percent"
+            app:paramValue="20" />
+
+        <!-- Radio buttons -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/curve_title"
+            android:textAppearance="@style/TextAppearance.MixLab.Title"
+            android:textSize="16sp" />
+
+        <RadioGroup
+            android:id="@+id/rgCurve"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbLinear"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:buttonTint="@color/deck_b"
+                android:text="@string/curve_linear"
+                android:textColor="@color/text" />
+
+            <RadioButton
+                android:id="@+id/rbSmooth"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:buttonTint="@color/deck_b"
+                android:checked="true"
+                android:text="@string/curve_smooth"
+                android:textColor="@color/text" />
+
+            <RadioButton
+                android:id="@+id/rbCut"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:buttonTint="@color/deck_b"
+                android:text="@string/curve_cut"
+                android:textColor="@color/text" />
+        </RadioGroup>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPreview"
+            style="@style/Widget.MixLab.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/live_preview"
+            app:icon="@drawable/ic_play" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

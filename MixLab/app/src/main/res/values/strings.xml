@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MixLab</string>
+    <string name="step_format">Step %1$d of 4</string>
+    <string name="nav_back">Back</string>
+
+    <!-- Panel 1 : Load decks -->
+    <string name="load_title">Load your decks</string>
+    <string name="load_subtitle">Pick two songs from your phone (MP3 or WAV).</string>
+    <string name="deck_tag_format">DECK %1$s</string>
+    <string name="change">Change</string>
+    <string name="no_song">No song selected</string>
+    <string name="no_song_hint">Tap Change to pick an audio file</string>
+    <string name="ready_to_analyze">Ready to analyze</string>
+    <string name="stats_format">%1$d BPM · Key %2$s · Energy %3$d</string>
+    <string name="artist_duration_format">%1$s · %2$s</string>
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="pick_songs">+ Pick songs from device</string>
+    <string name="analyze_both">Analyze both tracks</string>
+    <string name="analyzing">Analyzing…</string>
+    <string name="go_vibe">Choose your vibe</string>
+    <string name="error_pick">Could not open that file. Try another song.</string>
+    <string name="error_analyze">Analysis failed. Please try again.</string>
+
+    <!-- Panel 2 : Vibe -->
+    <string name="vibe_title">Choose your vibe</string>
+    <string name="mood_question">How do you feel right now?</string>
+    <string name="mood_chill">Chill</string>
+    <string name="mood_party">Party</string>
+    <string name="mood_workout">Workout</string>
+    <string name="mood_focus">Focus</string>
+    <string name="ai_picks">AI PICKS FOR YOU</string>
+    <string name="style_match_format">%1$d%%</string>
+    <string name="style_card_desc_format">%1$s, %2$s, %3$d percent match</string>
+    <string name="transition_label">Transition length</string>
+    <string name="prompt_hint">Ask the AI: \"make it dreamy…\"</string>
+    <string name="send_to_ai">Send to AI</string>
+    <string name="ai_adjusted">AI updated the ranking</string>
+    <string name="remix_it">Remix it</string>
+    <string-array name="transition_options">
+        <item>Auto</item>
+        <item>8 seconds</item>
+        <item>16 seconds</item>
+        <item>32 seconds</item>
+    </string-array>
+
+    <!-- Panel 3 : Mixer -->
+    <string name="mixer_title">Mixer console</string>
+    <string name="banner_format">AI recipe: %1$s</string>
+    <string name="crossfader">CROSSFADER</string>
+    <string name="tempo">Tempo</string>
+    <string name="bass">Bass</string>
+    <string name="reverb">Reverb</string>
+    <string name="echo">Echo</string>
+    <string name="unit_bpm">BPM</string>
+    <string name="unit_db">dB</string>
+    <string name="unit_percent" formatted="false">%</string>
+    <string name="curve_title">Crossfade curve</string>
+    <string name="curve_linear">Linear</string>
+    <string name="curve_smooth">Smooth</string>
+    <string name="curve_cut">Cut</string>
+    <string name="live_preview">Live preview</string>
+    <string name="stop_preview">Stop preview</string>
+    <string name="create_remix">Create remix</string>
+    <string name="rendering">Rendering…</string>
+    <string name="error_render">Could not create the remix. Please try again.</string>
+
+    <!-- Panel 4 : Result -->
+    <string name="result_title">Your remix</string>
+    <string name="result_tracks_format">%1$s × %2$s</string>
+    <string name="result_sub_format">%1$s remix · %2$s</string>
+    <string name="rewind_10">-10 s</string>
+    <string name="forward_10">+10 s</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="seek_remix">Remix position</string>
+    <string name="more_like_this">More like this</string>
+    <string name="less_like_this">Less like this</string>
+    <string name="feedback_more">Got it. More like this next time.</string>
+    <string name="feedback_less">Got it. Less like this next time.</string>
+    <string name="save_wav">Save WAV</string>
+    <string name="share">Share</string>
+    <string name="try_another">Try another style</string>
+
+    <!-- Save sheet -->
+    <string name="save_title">Save your remix</string>
+    <string name="file_name">File name</string>
+    <string name="file_name_required">Enter a file name</string>
+    <string name="sample_rate">Sample rate</string>
+    <string name="sample_rate_44">44.1 kHz (CD quality)</string>
+    <string name="sample_rate_48">48 kHz (studio)</string>
+    <string name="save_to">Save to</string>
+    <string name="loc_music">Music folder</string>
+    <string name="loc_downloads">Downloads folder</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="saved_format">Saved to %1$s</string>
+    <string name="saved_music">Music/MixLab</string>
+    <string name="saved_downloads">Downloads/MixLab</string>
+    <string name="error_save">Could not save the file.</string>
+    <string name="share_chooser">Share remix</string>
+</resources>

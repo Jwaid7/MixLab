@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="DeckCardView">
+        <attr name="deckLabel" format="string" />
+        <attr name="deckAccent" format="color" />
+    </declare-styleable>
+
+    <declare-styleable name="ParamSliderView">
+        <attr name="paramLabel" format="string" />
+        <attr name="paramMin" format="float" />
+        <attr name="paramMax" format="float" />
+        <attr name="paramValue" format="float" />
+        <attr name="paramStep" format="float" />
+        <attr name="paramUnit" format="string" />
+        <attr name="paramSigned" format="boolean" />
+    </declare-styleable>
+
+    <declare-styleable name="WaveformView">
+        <attr name="waveColor" format="color" />
+        <attr name="waveColorB" format="color" />
+    </declare-styleable>
+</resources>

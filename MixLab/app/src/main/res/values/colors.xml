@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0B0B14</color>
+    <color name="surface">#161624</color>
+    <color name="surface_variant">#202036</color>
+    <color name="deck_a">#FF2E88</color>
+    <color name="deck_b">#22D3EE</color>
+    <color name="text">#F5F5FA</color>
+    <color name="text_secondary">#A9A9C2</color>
+    <color name="divider">#2E2E4A</color>
+    <color name="banner_bg">#3322D3EE</color>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inflated by DeckCardView (used for both Deck A and Deck B) -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/txtDeckTag"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:letterSpacing="0.12"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            tools:text="DECK A" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnChange"
+            style="@style/Widget.MixLab.Button.Text"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/change" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtTrackTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/no_song"
+        android:textAppearance="@style/TextAppearance.MixLab.Title"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtTrackArtist"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="@string/no_song_hint"
+        android:textAppearance="@style/TextAppearance.MixLab.Body" />
+
+    <com.csci410.mixlab.ui.WaveformView
+        android:id="@+id/waveDeck"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginTop="12dp"
+        android:contentDescription="@string/ready_to_analyze" />
+
+    <TextView
+        android:id="@+id/txtTrackStats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAppearance="@style/TextAppearance.MixLab.Body"
+        android:textStyle="bold" />
+</merge>
